@@ -19,4 +19,4 @@ NCP, KT Cloud, AWS, OCI 환경에서 인프라 운영·마이그레이션 업무
 
 **Contact**
 
-[LinkedIn](링크드인 URL 붙여넣기)
+[LinkedIn](https://www.linkedin.com/in/taewoong-seo-9a6268435/)

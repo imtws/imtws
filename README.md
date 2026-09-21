@@ -1,6 +1,6 @@
 ### Cloud Infrastructure Engineer | MSP Ops · Internal Tooling
 
-NCP, KT Cloud, AWS 환경에서 인프라 운영·마이그레이션 업무를 하면서
+NCP, kt cloud, AWS 등 여러 CSP 환경에서 인프라 운영·마이그레이션 업무를 하면서
 반복 운영 작업을 줄이는 내부 툴을 직접 개발해왔습니다.
 
 **Tech Stack**

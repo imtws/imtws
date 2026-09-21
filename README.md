@@ -3,10 +3,6 @@
 NCP, KT Cloud, AWS 환경에서 인프라 운영·마이그레이션 업무를 하면서
 반복 운영 작업을 줄이는 내부 툴을 직접 개발해왔습니다.
 
-- 🔧 PHP 레거시 모니터링 시스템 → FastAPI + React + Docker 재설계
-- 🔧 실시간 스트리밍 서비스 모니터링/알람 자동화 (ffmpeg/nginx)
-- 🔧 Ansible 기반 서버 관리 및 SSH 접근 보안 체계 설계
-
 **Tech Stack**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)

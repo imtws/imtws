@@ -12,8 +12,16 @@ NCP, kt cloud, AWS 환경에서 인프라 운영과 마이그레이션을 하고
 
 **Stack**
 
-![Linux, Docker, Ansible, Terraform, PHP, Python, JavaScript, Bash](https://skillicons.dev/icons?i=linux,docker,ansible,terraform,php,python,js,bash)
-
-Nagios, MariaDB
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![Nagios](https://img.shields.io/badge/Nagios-444444?style=flat)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
 
 [LinkedIn](https://www.linkedin.com/in/taewoong-seo-9a6268435/)
